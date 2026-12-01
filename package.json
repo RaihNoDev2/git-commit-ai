@@ -1,0 +1,33 @@
+{
+  "name": "@raihnodev/git-commit-ai",
+  "version": "1.0.0",
+  "description": "Gera mensagens de commit convencionais a partir do git diff staged. Funciona offline, sem IA externa.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "git-commit-ai": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test"
+  },
+  "keywords": ["git", "commit", "conventional-commits", "cli", "typescript", "developer-tools"],
+  "author": "RaihNoDev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaihNoDev2/git-commit-ai.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
