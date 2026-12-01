@@ -4,6 +4,7 @@
 
 **Gera mensagens de commit convencionais a partir do `git diff` staged — offline, sem IA externa.**
 
+[![CI](https://img.shields.io/github/actions/workflow/status/RaihNoDev2/git-commit-ai/ci.yml?style=for-the-badge&labelColor=0D1117&logo=github)](../../actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-DC5368?style=for-the-badge&labelColor=0D1117)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117)](https://www.typescriptlang.org)
 [![Offline](https://img.shields.io/badge/offline-100%25-9F3047?style=for-the-badge&labelColor=0D1117)](#)
